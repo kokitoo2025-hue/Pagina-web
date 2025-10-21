@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo IV - Resultados Gráficos</title>
+  <style>
+    /* --- Estilos generales --- */
+    body {
+      background: linear-gradient(135deg, #e0ffe0, #c0e0c0);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #1a1a1a;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #2f5d2f;
+      margin-bottom: 20px;
+    }
+
+    h2, h3 {
+      color: #2f5d2f;
+      margin-bottom: 15px;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    /* --- Contenedor principal --- */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    /* --- Cuadro de tabla --- */
+    .cuadro {
+      border: 2px solid #2f5d2f;
+      border-radius: 10px;
+      background-color: #f9fff9;
+      padding: 20px;
+      margin: 25px auto;
+      max-width: 600px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    th, td {
+      border: 1px solid #b2d8b2;
+      padding: 12px 15px;
+      text-align: center;
+      word-wrap: break-word;
+    }
+
+    th {
+      background-color: #d6f5d6;
+      color: #2f5d2f;
+      font-weight: bold;
+    }
+
+    td {
+      background-color: #f9fff9;
+      color: #333;
+    }
+
+    .source {
+      font-style: italic;
+      margin-top: 10px;
+      color: #555;
+      text-align: center;
+    }
+
+    /* --- Galería en dos columnas --- */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); /* 🔹 dos columnas fijas */
+      gap: 25px;
+      margin-top: 40px;
+      justify-items: center;
+    }
+
+    .galeria a {
+      text-decoration: none;
+      color: #333;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .galeria a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .galeria img {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .caption {
+      margin-top: 8px;
+      font-size: 0.95em;
+      color: #2c3e50;
+      font-weight: 600;
+    }
+
+    /* --- Botón --- */
+    .button {
+      padding: 12px 24px;
+      background-color: white;
+      color: #3c9e5e;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 16px;
+      text-decoration: none;
+      box-shadow: 2px 2px 5px #2c7e4a;
+      display: inline-block;
+      transition: background-color 0.3s, transform 0.2s;
+      margin-top: 30px;
+    }
+
+    .button:hover {
+      background-color: #e0ffe9;
+      transform: scale(1.05);
+    }
+
+    /* --- Responsividad --- */
+    @media (max-width: 768px) {
+      .galeria {
+        grid-template-columns: 1fr; /* 🔹 una sola columna en pantallas pequeñas */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Capítulo IV - Resultados Gráficos</h1>
+
+  <div class="container">
+    <h2>Análisis e Interpretación de Datos</h2>
+    <p>El análisis de los resultados se organizó teniendo en cuenta los objetivos específicos.</p>
+
+    <h3>Cuadro Referencial de Encuestados</h3>
+
+    <div class="cuadro">
+      <table>
+        <tr>
+          <th>Encuestado</th>
+          <th>Descripción</th>
+        </tr>
+        <tr>
+          <td>Alumnos</td>
+          <td>Sexto grado de la Escuela Básica</td>
+        </tr>
+      </table>
+    </div>
+
+    <p class="source">Fuente: Treinta y cinco alumnos del sexto grado de la Escuela Básica, sede Itauguá, 2025.</p>
+
+    <h3>Información sobre características socio-laborales de los encuestados</h3>
+    <p>
+      En la investigación participaron treinta y cinco alumnos del sexto grado de la Escuela Básica. 
+      A los encuestados se les pidió la colaboración de forma individual para participar en el estudio, 
+      se les explicó la metodología con consentimiento previo y participación voluntaria.
+    </p>
+
+    <!-- --- Galería en dos columnas --- -->
+    <div class="galeria">
+      <a href="Img/Grafico1.png" target="_blank">
+        <img src="Img/tabla1.jpeg" alt="Gráfico 1 - Preferencia por Ciencias Naturales">
+        <div class="caption">Gráfico 1 - Preferencia por Ciencias Naturales</div>
+      </a>
+
+      <a href="Img/Grafico2.png" target="_blank">
+        <img src="Img/tabla2.jpeg" alt="Gráfico 2 - Temas de interés">
+        <div class="caption">Gráfico 2 - Temas de interés</div>
+      </a>
+
+      <a href="Img/Grafico3.png" target="_blank">
+        <img src="Img/tabla3.jpeg" alt="Gráfico 3 - Concepto de Ser Vivo">
+        <div class="caption">Gráfico 3 - Concepto de Ser Vivo</div>
+      </a>
+
+      <a href="Img/Grafico4.png" target="_blank">
+        <img src="Img/tabla4.jpeg" alt="Gráfico 4 - Formas de aprendizaje">
+        <div class="caption">Gráfico 4 - Formas de aprendizaje</div>
+      </a>
+
+      <a href="Img/Grafico5.png" target="_blank">
+        <img src="Img/tabla5.jpeg" alt="Gráfico 5 - Fotosíntesis y comprensión">
+        <div class="caption">Gráfico 5 - Fotosíntesis y comprensión</div>
+      </a>
+
+      <a href="Img/Grafico6.png" target="_blank">
+        <img src="Img/tabla6.jpeg" alt="Gráfico 6 - Uso de experimentos">
+        <div class="caption">Gráfico 6 - Uso de experimentos</div>
+      </a>
+
+      <a href="Img/Grafico7.png" target="_blank">
+        <img src="Img/tabla7.jpeg" alt="Gráfico 7 - Utilidad del conocimiento">
+        <div class="caption">Gráfico 7 - Utilidad del conocimiento</div>
+      </a>
+
+      <a href="Img/Grafico8.png" target="_blank">
+        <img src="Img/tabla8.jpeg" alt="Gráfico 8 - Estado del agua">
+        <div class="caption">Gráfico 8 - Estado del agua</div>
+      </a>
+
+      <a href="Img/Grafico9.png" target="_blank">
+        <img src="Img/tabla9.jpeg" alt="Gráfico 9 - Actividades al aire libre">
+        <div class="caption">Gráfico 9 - Actividades al aire libre</div>
+      </a>
+
+      <a href="Img/Grafico10.png" target="_blank">
+        <img src="Img/tabla10.jpeg" alt="Gráfico 10 - Dispositivos tecnológicos">
+        <div class="caption">Gráfico 10 - Dispositivos tecnológicos</div>
+      </a>
+    </div>
+
+    <a href="Portada.html" class="button">Volver al inicio</a>
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+

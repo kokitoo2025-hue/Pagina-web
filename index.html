@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto Educativo</title>
+  <style>
+    /* 🔹 Reinicio general */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background-color: #05FF87;
+      color: #063d1e;
+      min-height: 100vh;
+      width: 100%;
+      text-align: center;
+      margin: 0;
+      padding-bottom: 40px;
+    }
+
+    /* 🔹 Encabezado */
+    header {
+      width: 100vw; /* ocupa todo el ancho visible */
+      background-color: #04d373;
+      padding: 25px 0;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .contenedor {
+      width: 90%;
+      max-width: 1200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .banner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      padding: 10px 20px;
+    }
+
+    .banner img {
+      width: 120px;
+      height: auto;
+      transition: transform 0.2s ease;
+      border-radius: 8px;
+    }
+
+    .banner img:hover {
+      transform: scale(1.1);
+    }
+
+    /* 🔹 Contenido principal */
+    main {
+      width: 95%;
+      max-width: 1200px;
+      background-color: #9cffc9;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      margin: 30px auto 0 auto;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #063d1e;
+      margin: 30px 0 20px 0;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    h2, h3 {
+      color: #064c28;
+      margin: 10px 0;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 10px auto;
+      max-width: 900px;
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style-type: disc;
+      text-align: left;
+      max-width: 400px;
+      margin: 0 auto 30px auto;
+      padding-left: 20px;
+    }
+
+    ul li {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+
+    img {
+      width: 100%;
+      max-width: 450px;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .lugar-fecha {
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+
+    .año {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background-color: #ffffff;
+      color: #03753a;
+      border: none;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 18px;
+      text-decoration: none;
+      box-shadow: 3px 3px 7px rgba(0,0,0,0.3);
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .button:hover {
+      background-color: #e0ffe9;
+      transform: scale(1.05);
+    }
+
+    /* 🔹 Responsive */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.2em;
+      }
+
+      main {
+        width: 98%;
+        padding: 25px;
+      }
+
+      p, ul li {
+        font-size: 16px;
+      }
+
+      .banner img {
+        width: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔹 Encabezado -->
+  <header>
+    <div class="contenedor">
+      <div class="banner">
+        <img src="Img/Logo-mec-py.png" alt="Logo del MEC de Paraguay">
+      </div>
+    </div>
+  </header>
+
+  <!-- 🔹 Contenido principal -->
+  <main>
+    <section>
+      <h1>MINISTERIO DE EDUCACIÓN Y CIENCIAS</h1>
+      <h1>COLEGIO NACIONAL AMADO BITTAR</h1>
+      <h2>PROYECTO EDUCATIVO</h2>
+    </section>
+
+    <section>
+      <h3><strong>Tema:</strong></h3>
+      <p>Diseñar juegos interactivos de Ciencias Naturales para alumnos del sexto grado.</p>
+    </section>
+
+    <section>
+      <h3><strong>Título:</strong></h3>
+      <p>Diseñar juegos educativos interactivos para alumnos del sexto grado de la escuela N°408 Amado Bittar de la Ciudad de Itauguá, año 2025.</p>
+    </section>
+
+    <section>
+      <h3><strong>Subtema:</strong></h3>
+      <p>Juegos interactivos didácticos de Ciencias Naturales.</p>
+      <img src="Imagen de WhatsApp 2025-05-01 a las 18.26.56_cfeca869.jpg" alt="Logo de juegos educativos">
+    </section>
+
+    <section>
+      <h3><strong>Integrantes:</strong></h3>
+      <ul>
+        <li>Rosmary Escobar</li>
+        <li>Abigail Báez</li>
+        <li>Gabriela Olmedo</li>
+        <li>Milagros Amarilla</li>
+        <li>Christian Duarte</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="lugar-fecha">Itauguá - Paraguay</div>
+      <div class="año">Año: 2025</div>
+    </section>
+
+    <a href="Portada.html" class="button">⬅ Portada principal</a>
+  </main>
+
+</body>
+</html>
